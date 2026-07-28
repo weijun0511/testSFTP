@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Widget</class>
+ <widget class="QWidget" name="Widget">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>SFTP_Client</string>
+  </property>
+  <layout class="QFormLayout" name="formLayout">
+   <item row="0" column="1">
+    <widget class="QLineEdit" name="lineEdit_SFTP_IP">
+     <property name="text">
+      <string>172.27.217.50</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QLineEdit" name="lineEdit_SFTP_Port">
+     <property name="text">
+      <string>22222</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <widget class="QLineEdit" name="lineEdit_SFTP_ID">
+     <property name="text">
+      <string>xports</string>
+     </property>
+    </widget>
+   </item>
+   <item row="0" column="0">
+    <widget class="QLabel" name="label_SFTP_IP">
+     <property name="text">
+      <string>SFTP_IP</string>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="label_SFTP_Port">
+     <property name="text">
+      <string>SFTP_Port</string>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="label_SFTP_ID">
+     <property name="text">
+      <string>SFTP_ID</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="label_SFTP_PW">
+     <property name="text">
+      <string>SFTP_PW</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="label_SFTP_PATH">
+     <property name="text">
+      <string>SFTP_PATH</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="0">
+    <widget class="QLabel" name="label_SFTP_FN">
+     <property name="text">
+      <string>SFTP_FN</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="label_PC_FN">
+     <property name="text">
+      <string>PC_FN</string>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QLineEdit" name="lineEdit_SFTP_PW">
+     <property name="text">
+      <string>123qwe++</string>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <widget class="QLineEdit" name="lineEdit_SFTP_PATH">
+     <property name="text">
+      <string>xuanen99/</string>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="1">
+    <widget class="QLineEdit" name="lineEdit_SFTP_FN">
+     <property name="text">
+      <string>test.txt</string>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="1">
+    <widget class="QLineEdit" name="lineEdit_PC_FN">
+     <property name="text">
+      <string>test.txt</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="0">
+    <widget class="QLabel" name="label_RESULT">
+     <property name="text">
+      <string>RESULT</string>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="1">
+    <widget class="QTextEdit" name="textEdit_RESULT"/>
+   </item>
+   <item row="8" column="1">
+    <widget class="QPushButton" name="pushButton_DOWNLOAD">
+     <property name="text">
+      <string>下載</string>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="0">
+    <widget class="QPushButton" name="pushButton_UPLOAD">
+     <property name="text">
+      <string>上傳</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
